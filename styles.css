@@ -1,0 +1,176 @@
+.hide {
+    transition: transform 2s ease, opacity 2s ease;
+    transform: translateX(1000px);
+    opacity: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 10px;
+    /*font-family: Roboto, sans-serif;*/
+    font-family: 'Inter', sans-serif;
+}
+
+header {
+    background: linear-gradient(135deg, #1e293b, #334155);
+    color: #ffffff;
+    padding: 2.5rem 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    border-bottom: 3px solid #64748b;
+}
+
+header h1 {
+    margin: 0;
+    text-align: center;
+    color: #ffffff;
+    font-size: 3.2rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+}
+
+footer {
+    background-color: #f8f9fa;
+    color: #6c757d;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+#moviesList td {
+    padding: 5px 8px;
+}
+
+#moviesList td:first-child {
+    width: 30px;
+    padding-right: 0;
+}
+
+#moviesList td:last-child {
+    padding-left: 5px;
+}
+
+#moviesList input[type="checkbox"] {
+    margin: 0;
+    vertical-align: middle;
+}
+
+/* Column spacing */
+.row {
+    align-items: flex-start;
+}
+
+.movie-column {
+    padding: 0 2rem;
+}
+
+/* Tables */
+table {
+    width: 100%;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    main {
+        padding: 1rem;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+
+    .movie-column {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* Main sections */
+.movie-column {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 2.5rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    margin: 1rem;
+}
+
+/* Section headings */
+.movie-column h2 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Subtle hover effect */
+.movie-column {
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.movie-column:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+/* Layout */
+.row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Cards */
+.movie-column {
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 25px !important;
+    margin: 0;
+    min-width: 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.movie-column:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+/* Headings */
+.movie-column h2 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 12px;
+    margin: 0 0 20px 0;
+}
+
+/* Tables */
+.movie-column table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .movie-column {
+        width: 100%;
+        max-width: 100%;
+    }
+}

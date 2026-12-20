@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <title>My favorite movies to watch</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <h1>My favorite movies to watch</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="row">
+
+                <!-- Movies list -->
+                <div class="column column-60 movie-column">
+                    <h2><i class="fa-solid fa-film"></i> Movie List</h2>
+
+
+                    <table>
+                        <tbody id="moviesList">
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>The Matrix</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Indiana Jones</td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>Casino Royale</td>
+                            </tr>
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <td colspan="2">
+                                    <button onclick="deleteSelected()">
+                                        <i class="fa-solid fa-trash"></i>
+                                        Delete selected
+                                    </button>
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <!-- Add movie form -->
+                <div class="column column-40 movie-column">
+                    <h2><i class="fa-solid fa-plus-circle"></i> Add Movie</h2>
+
+                    <table>
+                        <tr>
+                            <td>Title:</td>
+                            <td><input type="text" id="inputTitle"></td>
+                        </tr>
+
+                        <tr>
+                            <td>Year:</td>
+                            <td><input type="text" id="inputYear"></td>
+                        </tr>
+
+                        <tr>
+                            <td>Actors:</td>
+                            <td><input type="text" id="inputActors"></td>
+                        </tr>
+
+                        <tr>
+                            <td colspan="2">
+                                <button onclick="addMovie()">
+                                    <i class="fa-solid fa-file-circle-plus"></i>
+                                    Add
+                                </button>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; 2026 My movie database.
+        </div>
+    </footer>
+
+    <script src="jsscript.js"></script>
+
+</body>
+</html>
