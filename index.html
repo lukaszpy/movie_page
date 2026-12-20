@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modal.css">
 </head>
 
 <body>
@@ -49,47 +50,52 @@
 
                         <tfoot>
                             <tr>
-                                <td colspan="2">
+                                <td>
                                     <button onclick="deleteSelected()">
                                         <i class="fa-solid fa-trash"></i>
                                         Delete selected
                                     </button>
                                 </td>
-                            </tr>
+                                <td>
+                                    <button onclick="openAddMovie()">
+                                        <i class="fa-solid fa-plus"></i> Add Movie
+                                    </button>
+                                </td>
+                            </td>
                         </tfoot>
                     </table>
                 </div>
 
                 <!-- Add movie form -->
-                <div class="column column-40 movie-column">
-                    <h2><i class="fa-solid fa-plus-circle"></i> Add Movie</h2>
+<!--                <div class="column column-40 movie-column">-->
+<!--                    <h2><i class="fa-solid fa-plus-circle"></i> Add Movie</h2>-->
 
-                    <table>
-                        <tr>
-                            <td>Title:</td>
-                            <td><input type="text" id="inputTitle"></td>
-                        </tr>
+<!--                    <table>-->
+<!--                        <tr>-->
+<!--                            <td>Title:</td>-->
+<!--                            <td><input type="text" id="inputTitle"></td>-->
+<!--                        </tr>-->
 
-                        <tr>
-                            <td>Year:</td>
-                            <td><input type="text" id="inputYear"></td>
-                        </tr>
+<!--                        <tr>-->
+<!--                            <td>Year:</td>-->
+<!--                            <td><input type="text" id="inputYear"></td>-->
+<!--                        </tr>-->
 
-                        <tr>
-                            <td>Actors:</td>
-                            <td><input type="text" id="inputActors"></td>
-                        </tr>
+<!--                        <tr>-->
+<!--                            <td>Actors:</td>-->
+<!--                            <td><input type="text" id="inputActors"></td>-->
+<!--                        </tr>-->
 
-                        <tr>
-                            <td colspan="2">
-                                <button onclick="addMovie()">
-                                    <i class="fa-solid fa-file-circle-plus"></i>
-                                    Add
-                                </button>
-                            </td>
-                        </tr>
-                    </table>
-                </div>
+<!--                        <tr>-->
+<!--                            <td colspan="2">-->
+<!--                                <button onclick="addMovie()">-->
+<!--                                    <i class="fa-solid fa-file-circle-plus"></i>-->
+<!--                                    Add-->
+<!--                                </button>-->
+<!--                            </td>-->
+<!--                        </tr>-->
+<!--                    </table>-->
+<!--                </div>-->
 
             </div>
         </div>
@@ -100,6 +106,42 @@
             &copy; 2026 My movie database.
         </div>
     </footer>
+
+     <div id="movieModal" class="modal" onclick="closeModalOutside(event)">
+        <div class="modal-content movie-column">
+
+            <div class="modal-header">
+                <h2><i class="fa-solid fa-film"></i> Add Movie</h2>
+
+                <button class="close-button" onclick="closeAddMovie()">
+                    &times;
+                </button>
+            </div>
+
+            <table>
+                <tr>
+                    <td>Title:</td>
+                    <td><input type="text" id="inputTitle"></td>
+                </tr>
+                <tr>
+                    <td>Year:</td>
+                    <td><input type="text" id="inputYear"></td>
+                </tr>
+                <tr>
+                    <td>Actors:</td>
+                    <td><input type="text" id="inputActors"></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button onclick="addMovie()">
+                            <i class="fa-solid fa-plus"></i> Add
+                        </button>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </div>
 
     <script src="jsscript.js"></script>
 
